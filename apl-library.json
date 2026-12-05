@@ -1,0 +1,20 @@
+{
+  "name": "yaql",
+  "package": "yaql",
+  "version": "1.0.0",
+  "title": "مكتبة yaql — مكتبة yaql للغة APL للغة APL",
+  "description": "مكتبة yaql للغة APL. كلمات عربية للغة APL تلف حزمة yaql.",
+  "entry": "yaql_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "yaql"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "yaql"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-yaql"
+}
