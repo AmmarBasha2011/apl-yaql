@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة yaql لـ APL.
 
-مكتبة yaql للغة APL.
+مكتبة yaql — مكتبة yaql للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية yaql، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -542,7 +542,7 @@ IMPORT_CHECK = r"(?<![\w.])(?:yaql)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 YAQL_HELP = [
-    "# yaql - مكتبة yaql للغة APL",
+    "# yaql - مكتبة yaql — مكتبة yaql للغة APL للغة APL",
 ]
 
 _YAQL_TOKEN = re.compile(
