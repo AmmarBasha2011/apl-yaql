@@ -3,7 +3,7 @@
  "package": "yaql",
  "version": "1.0.0",
  "title": "مكتبة yaql للغة APL",
- "description": "مكتبة yaql للغة APL. كلمات عربية للغة APL تلف حزمة yaql.",
+ "description": "لغة استعلام للبيانات بتراكيب تعبيرية بأسماء عربية: السياق والدوال.",
  "entry": "yaql_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
